@@ -1,5 +1,5 @@
-- :file_folder: [App documentation](documentation/);
-- :link: [Bootcamp Documentation SDS 5 pt-BR](https://github.com/devsuperior/sds5);
+- :file_folder: [Dscatalog resources](https://github.com/devsuperior/dscatalog-resources);
+- :art: [Dscatalog Figma](https://www.figma.com/file/1n0aifcfatWv9ozp16XCrq/DSCatalog-Bootcamp)
 - :link: [Official Apache Maven documentation](https://maven.apache.org/guides/index.html);
 - :link: [Spring Boot Maven Plugin Reference Guide](https://docs.spring.io/spring-boot/docs/2.4.12/maven-plugin/reference/htmlsingle/);
 - :link: [Create an OCI image](https://docs.spring.io/spring-boot/docs/2.4.12/maven-plugin/reference/html/#build-image);
