@@ -2,7 +2,7 @@
 
 <!-- Before starting :checkered_flag:, you need to have [Git](https://git-scm.com), [yarn](https://yarnpkg.com/)-->
 
-Before starting :checkered_flag:, you need to have [Java JDK17](https://www.oracle.com/java/technologies/downloads/#java17), [Git](https://git-scm.com) and [Maven](https://maven.apache.org/install.html) installed.
+Before starting :checkered_flag:, you need to have [Java JDK 17](https://www.oracle.com/java/technologies/downloads/#java17), [Git](https://git-scm.com) and [Maven](https://maven.apache.org/install.html) installed.
 
 ## :checkered_flag: Starting
 
@@ -27,7 +27,7 @@ cd catalog/backend
 > The backend API will initialize in the browser\
 > <http://localhost:8080/swagger-ui/index.html>
 
-> 🚧 The backend is 🚀 Under construction...  🚧
+> 🚧 The frontend is 🚀 Under construction...  🚧
 
 <!--
 > Access
