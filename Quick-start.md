@@ -24,8 +24,8 @@ cd catalog/backend
 ./mvnw spring-boot:run
 ```
 
-> The backend API will initialize in the browser\
-> <http://localhost:8080/swagger-ui/index.html>
+> The API back end will initialize in the browser in <http://localhost:8080/swagger-ui/index.html>\
+> and in-memory H2 database will be initialized in <http://localhost:8080/h2-console>
 
 > 🚧 The frontend is 🚀 Under construction...  🚧
 
