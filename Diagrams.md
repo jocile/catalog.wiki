@@ -1,10 +1,19 @@
 ## Class diagram
 
-[![](https://mermaid.ink/img/pako:eNqVUstqwzAQ_BWhU1viHxAmNCS9hRzqqy-LtHYFshRW64IJzrdXeTh23Kale5JmR7MzYg9SB4NSSe0gxo2FmqApvUh1RsQaGOtA3eECnirP0bPlbrkcsdcNMEyuK-dWVMd18JGp1Rxo0tyFh71MWCOU2AZfT0EPDSa4YLJDo__J5TvuQ7Q89ZvndAMz6xmpAo2D9wcqMbSkcaKhg2cKziGNqSvrTcr59Cy2NvJxeH38RblA-rR3wvGCjKqZGP2myN-T_Wv8bLB4ybIb9jdjPnT-QXdkuZANUgPWpHU6Jywlf2CDpVTpaLCC1nEpS98nars36d2bOalLVYGLuJDQcig6r6VKi4ED6bqVV1b_BRcr4Wk)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqVUstqwzAQ_BWhU1viHxAmNCS9hRzqqy-LtHYFshRW64IJzrdXeTh23Kale5JmR7MzYg9SB4NSSe0gxo2FmqApvUh1RsQaGOtA3eECnirP0bPlbrkcsdcNMEyuK-dWVMd18JGp1Rxo0tyFh71MWCOU2AZfT0EPDSa4YLJDo__J5TvuQ7Q89ZvndAMz6xmpAo2D9wcqMbSkcaKhg2cKziGNqSvrTcr59Cy2NvJxeH38RblA-rR3wvGCjKqZGP2myN-T_Wv8bLB4ybIb9jdjPnT-QXdkuZANUgPWpHU6Jywlf2CDpVTpaLCC1nEpS98nars36d2bOalLVYGLuJDQcig6r6VKi4ED6bqVV1b_BRcr4Wk)
+[![](https://mermaid.ink/img/pako:eNq9U8FqwzAM_RXj0zaaHwilrDRjl7LBsmMuxlYyg2MXWRmEkn773DZpnaztGIP5ZD09Pz9J9pZLp4CnXBrhfaZFhaIuLAvrgLCVIKgcttsjuF_zOVjS1C4WZ-wxEySicGnMEiu_ctYTNpIcRskXdzWXMK1YytbOVjFoRQ0Bzgn1kOguuXyDjfOapn7xBCfaEmApJAzur-h416CEkYp0ltAZAxhXXmqrQrV392ytPe0Ghd0N9RzwU0_E_RGLlRN29h2K_17jn0xk768jA4rcaKDPQKFTEZBPgX-bcWSZPSTJKR5n-67-khE0fyZNWz59JrcVL7L6a_iM14C10Cr8wcM8Ck4fUEPB07BVUIrGUMEL2wVqs1Hh-JPaW-FpKYyHGRcNuby1kqeh0zCQ-q_cs7ovje88_g)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNq9U8FqwzAM_RXj0zaaHwilrDRjl7LBsmMuxlYyg2MXWRmEkn773DZpnaztGIP5ZD09Pz9J9pZLp4CnXBrhfaZFhaIuLAvrgLCVIKgcttsjuF_zOVjS1C4WZ-wxEySicGnMEiu_ctYTNpIcRskXdzWXMK1YytbOVjFoRQ0Bzgn1kOguuXyDjfOapn7xBCfaEmApJAzur-h416CEkYp0ltAZAxhXXmqrQrV392ytPe0Ghd0N9RzwU0_E_RGLlRN29h2K_17jn0xk768jA4rcaKDPQKFTEZBPgX-bcWSZPSTJKR5n-67-khE0fyZNWz59JrcVL7L6a_iM14C10Cr8wcM8Ck4fUEPB07BVUIrGUMEL2wVqs1Hh-JPaW-FpKYyHGRcNuby1kqeh0zCQ-q_cs7ovje88_g)
 
 ## ER diagram
 
-[![](https://mermaid.ink/img/pako:eNpFjkEKwjAQRa8SZt0TZFdr0SKI1C4DMjbTGmgSiZNFKbm70Vb8q8_j8WcW6L0mkEBhb3AMaJUTOXy_9cg0-jCLZUWf7JpDc-6E0eJy-tPqWLZl1dWtcGhp5Uk5KMBSsGh03v-OKOAHZQNkrpoGjBMrUC5lNT51Plhrwz6AHHB6UQEY2V9n14PkEOknbZ9uVnoD5HM-YQ)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpFjkEKwjAQRa8SZt0TZFdr0SKI1C4DMjbTGmgSiZNFKbm70Vb8q8_j8WcW6L0mkEBhb3AMaJUTOXy_9cg0-jCLZUWf7JpDc-6E0eJy-tPqWLZl1dWtcGhp5Uk5KMBSsGh03v-OKOAHZQNkrpoGjBMrUC5lNT51Plhrwz6AHHB6UQEY2V9n14PkEOknbZ9uVnoD5HM-YQ)
+[![](https://mermaid.ink/img/pako:eNqFkk1ugzAQha9ieZ1cgF0VUBeNSgRhUYmNiwc6kn_Q2CiKgLvXgRAphKre2Hrz2fP87J5XVgKPOFCMoiGhS8PCKPIkY8Ow3w89y9JjwiJWWeMFGjcDpyyNi8OZpTNzeDsn72n29cJNB_XzmrGjNQ1DyU4fi5J7wqDVSM5_Cg0rXYlNGbRAtdJa4dzFkpzlcZ4m7_2KFJ23hP76l6vx-Yr_uzevDiW4irD1aM1SiW33rYC1hNWaRt0UpJ66PxJ9tN8ysGFh5DuugUJCMrzrtLvk_gdCnUdhKaEWnfIlL80N7VopPCQSQyY8qoVysOO3hPKrqXjkqYMFuv-QOzX-AqZDrsU)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqFkk1ugzAQha9ieZ1cgF0VUBeNSgRhUYmNiwc6kn_Q2CiKgLvXgRAphKre2Hrz2fP87J5XVgKPOFCMoiGhS8PCKPIkY8Ow3w89y9JjwiJWWeMFGjcDpyyNi8OZpTNzeDsn72n29cJNB_XzmrGjNQ1DyU4fi5J7wqDVSM5_Cg0rXYlNGbRAtdJa4dzFkpzlcZ4m7_2KFJ23hP76l6vx-Yr_uzevDiW4irD1aM1SiW33rYC1hNWaRt0UpJ66PxJ9tN8ysGFh5DuugUJCMrzrtLvk_gdCnUdhKaEWnfIlL80N7VopPCQSQyY8qoVysOO3hPKrqXjkqYMFuv-QOzX-AqZDrsU)
+
+| Value (left) |	Value (right) |	Meaning |
+| :------: | :------: | --- |
+| \|o | o\| | 	Zero or one |
+| \|\|| \|\||	Exactly one |
+| }o	| o{	|  Zero or more (no upper limit) |
+| }\|	| \|{ |	One or more (no upper limit) |
+
+![Entities diagram](https://github.com/jocile/catalog/blob/main/docs/diagrams/EntitiesER.drawio.svg)
 
 ## References
 
