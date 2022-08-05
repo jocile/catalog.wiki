@@ -6,4 +6,4 @@
 
 :memo: [Mermaid diagrams](https://mermaid-js.github.io/)
 
-:chart_with_upwards_trend: [Diagrams online editor](https://mermaid-js.github.io/mermaid-live-editor/
+:chart_with_upwards_trend: [Diagrams online editor](https://mermaid-js.github.io/mermaid-live-editor/)
